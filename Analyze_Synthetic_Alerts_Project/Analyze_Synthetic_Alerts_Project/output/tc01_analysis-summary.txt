@@ -1,0 +1,1 @@
+SYNTHETIC ALERT ANALYSIS\nTotal alerts analyzed: 24\nUnique assets: 8\nTime range: 2026-12-01 09:00:12 to 2026-12-01 11:15:26\nHigh severity: 9\nMedium severity: 10\nLow severity: 5\n\nTriage note: High-severity alerts are prioritized for human review. This is a basic rule-based exercise, not proof of compromise.

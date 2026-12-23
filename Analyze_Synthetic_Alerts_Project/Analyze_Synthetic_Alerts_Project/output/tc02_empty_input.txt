@@ -1,0 +1,1 @@
+PASS: empty dataset detected; 0 alerts; analysis skipped safely

@@ -1,0 +1,4 @@
+test_id,test_case,expected_result,observed_result,evidence
+TC01,Normal input,Analysis completes for all valid rows,PASS: analyzed 24 alerts; output CSVs and summary generated,output/tc01_analysis-summary.txt and tc01_*.csv
+TC02,Empty input,No crash; report zero alerts,PASS: empty dataset detected; 0 alerts; analysis skipped safely,output/tc02_empty_input.txt
+TC03,Invalid severity,Reject unsupported severity value 'Critical',"PASS: invalid severity rejected - severity: unsupported values at zero-based row indexes [0]; allowed=['High', 'Low', 'Medium']",severity='Critical' at zero-based row index 0

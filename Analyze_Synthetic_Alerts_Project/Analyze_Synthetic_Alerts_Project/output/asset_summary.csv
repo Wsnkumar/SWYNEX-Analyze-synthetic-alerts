@@ -1,0 +1,9 @@
+asset,total_alerts,high_alerts
+WEB-SRV-01,5,3
+FILE-SRV-01,4,0
+WEB-SRV-02,4,2
+DB-SRV-01,3,0
+DB-SRV-02,2,0
+LAPTOP-014,2,2
+LAPTOP-022,2,1
+LAPTOP-031,2,1
